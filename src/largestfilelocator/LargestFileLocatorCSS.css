@@ -1,0 +1,24 @@
+.button {
+
+    -fx-background-color: #ffc700;
+    -fx-text-fill: #332800;
+
+}
+
+.button:hover {
+    -fx-background-color: #ffd84d;
+    -fx-text-fill: #000000;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0.2, 0, 1);
+}
+
+
+.button:pressed {
+    -fx-background-color : #cc9f00;
+    -fx-text-fill: #ffeeb3;
+
+}
+
+.button:armed {
+    -fx-background-color : #cc9f00;
+    -fx-text-fill: #ffeeb3;
+}
